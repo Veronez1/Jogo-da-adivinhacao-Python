@@ -1,0 +1,1 @@
+{"name": "Alerta Branco", "short_name": "Alerta Branco", "start_url": "./index.html", "display": "fullscreen", "orientation": "landscape", "background_color": "#080d15", "theme_color": "#080d15", "icons": [{"src": "icone.png", "sizes": "512x512", "type": "image/png"}]}
